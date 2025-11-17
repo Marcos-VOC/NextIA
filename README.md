@@ -22,3 +22,7 @@ Vá ao VSCode, na mesma janela em que foi aberta no passo 3 e abra o terminal in
 
 Uma vez que todas as dependências estão instaladas, o usuário pode iniciar o servidor de forma local em sua rede. Com o terminal ainda aberto, digite o comando: "npm run dev".
 Isso irá iniciar as aplicações do Next.js, possibilitando o acesso ao site de forma local. Vá em seu navegador e digite na barra de pesquisa: "http://localhost:9002". Dessa forma, o usuário terá acesso ao projeto.
+
+**7. Acessar o site via web**
+
+Após conclusão do projeto, o site foi hospedado na plataforma Vercel, dos mesmos criadores do NextJS. Para acessá-lo, basta clicar no link a seguir: https://next-ia.vercel.app/
