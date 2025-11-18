@@ -25,4 +25,4 @@ Isso irá iniciar as aplicações do Next.js, possibilitando o acesso ao site de
 
 **7. Acessar o site via web**
 
-Após conclusão do projeto, o site foi hospedado na plataforma Vercel, dos mesmos criadores do NextJS. Para acessá-lo, basta clicar no link a seguir: https://next-ia.vercel.app/
+Após conclusão do projeto, o site foi hospedado na plataforma Vercel, dos mesmos criadores do NodeJS. Para acessá-lo, basta clicar no link a seguir: https://next-ia.vercel.app/
